@@ -1,0 +1,6 @@
+#!/bin/sh
+#
+# version.sh is a convenience method that looks up
+# the currently running application's version.  This
+# script is usually copied into `/usr/bin/container-version`
+/usr/local/bin/n8n --version

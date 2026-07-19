@@ -31,13 +31,17 @@ RUN /usr/sbin/usermod -l $USER alpine \
 # ╭――――――――――――――――――――╮
 # │ ENTRYPOINT         │
 # ╰――――――――――――――――――――╯
-# Overwrite upstream entrypoint
-# COPY entrypoint.sh /usr/bin/container-entrypoint
+COPY ./etc/services.d/n8n/run/n8n.s6 /etc/services.d/n8n/run/n8n.s6
+
+# ╭――――――――――――――――――――╮
+# │ VERSION            │
+# ╰――――――――――――――――――――╯
+COPY ./usr/bin/container-version /usr/bin/container-version
+COPY ./usr/bin/container-latest /usr/bin/container-latest
 
 # ╭――――――――――――――――――――╮
 # │ APPLICATION        │
 # ╰――――――――――――――――――――╯
-COPY n8n.s6 /etc/services.d/n8n/run
 RUN /bin/sed -i 's|dl-cdn.alpinelinux.org/alpine/|mirror.math.princeton.edu/pub/alpinelinux/|g' /etc/apk/repositories \
  && /sbin/apk add --no-cache nodejs npm python3 \
  && echo "n8n@${IMAGE_VERSION}" \

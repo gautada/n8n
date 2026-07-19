@@ -1,0 +1,6 @@
+#! /bin/sh
+#
+# `/usr/bin/container-latest` script checks if what the latest
+# available version.
+
+/usr/bin/npm view n8n version
