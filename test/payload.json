@@ -1,0 +1,52 @@
+{
+  "ref": "refs/heads/main",
+  "before": "a10867b14bb761a232cd80139fbd4c0d33264b9",
+  "after": "5a1b3c9e2f4d6a8b0c1e3f5a7b9d1c3e5f7a9b1d",
+  "repository": {
+    "id": 123456789,
+    "name": "hermes",
+    "full_name": "gautada/hermes",
+    "private": true,
+    "owner": {
+      "login": "example",
+      "id": 9123456789,
+      "type": "User"
+    },
+    "html_url": "https://github.com/gautada/hermes",
+    "default_branch": "main"
+  },
+  "pusher": {
+    "name": "example",
+    "email": "adam@example.com"
+  },
+  "sender": {
+    "login": "example",
+    "id": 987654321,
+    "type": "User"
+  },
+  "created": false,
+  "deleted": false,
+  "forced": false,
+  "base_ref": null,
+  "compare": "https://github.com/adamgautier/hermes/compare/a10867b14bb7...5a1b3c9e2f4d",
+  "commits": [
+    {
+      "id": "5a1b3c9e2f4d6a8b0c1e3f5a7b9d1c3e5f7a9b1d",
+      "message": "Fix EACCES issue",
+      "timestamp": "2026-08-13T10:15:00-07:00",
+      "author": { "name": "Adam", "email": "adam@gexample.com" },
+      "committer": { "name": "Adam", "email": "adam@example.com" },
+      "added": [],
+      "removed": [],
+      "modified": ["src/index.js"]
+    }
+  ],
+  "head_commit": {
+    "id": "5a1b3c9e2f4d6a8b0c1e3f5a7b9d1c3e5f7a9b1d",
+    "message": "Fix EACCES issue",
+    "timestamp": "2026-08-13T10:15:00-07:00",
+    "author": { "name": "Adam", "email": "adam@example.com" },
+    "committer": { "name": "Adam", "email": "adam@example.com" }
+  }
+}
+
