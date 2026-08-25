@@ -54,7 +54,7 @@ RUN apt-get update \
 # ╭――――――――――――――――――――╮
 # │ ENTRYPOINT         │
 # ╰――――――――――――――――――――╯
-COPY ./etc/services.d/n8n/run/n8n.s6 /etc/services.d/n8n/run/n8n.s6
+COPY etc/services.d/n8n/run /etc/services.d/n8n/run
 
 # ╭――――――――――――――――――――╮
 # │ VERSION            │
