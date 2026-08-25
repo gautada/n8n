@@ -44,7 +44,7 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/* \
  && echo "n8n@${IMAGE_VERSION}" \
  && npm install "n8n@${IMAGE_VERSION}" -g \
- && ln -fsv /mnt/volumes/data/n8n /home/$USER/.n8n
+ && ln -fsv /mnt/volumes/data/ /home/$USER/.n8n
 
 # ╭――――――――――――――――――――╮
 # │ BACKUP             │
