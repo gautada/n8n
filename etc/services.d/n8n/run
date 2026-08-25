@@ -1,0 +1,5 @@
+#!/bin/sh
+
+set -e
+
+su n8n -c "/usr/bin/n8n"
