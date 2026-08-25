@@ -37,6 +37,7 @@ RUN /usr/sbin/usermod -l $USER debian \
 # hadolint ignore=DL3008
 RUN apt-get update \
  && apt-get install -y --no-install-recommends python3 \
+ && apt-get upgrade --yes \
  && curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
  && apt-get install -y --no-install-recommends nodejs \
  && corepack enable \
